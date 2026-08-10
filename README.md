@@ -25,6 +25,19 @@
 
 ---
 
+### 🔨 Featured Projects
+
+| Project | What it is | Stack |
+|---------|------------|-------|
+| [**jugasaro-store**](https://github.com/joansaro/jugasaro-store) | Full-featured e-commerce platform: coupons, shipping & tracking, reviews with moderation, returns (RMA), audited inventory, sales reports and email outbox | NestJS · Next.js · Prisma · PostgreSQL |
+| [**joansaro-contratos**](https://github.com/joansaro/joansaro-contratos) | E-signature platform: multi-signer routing, audit trail, certified PDFs, public document verification | Next.js 15 · Prisma · pdf-lib |
+| [**ironhaus**](https://github.com/joansaro/ironhaus) | Gym management system: class booking with capacity rules, memberships and check-ins | NestJS · React · TypeORM · Docker |
+| [**joansaro-portfolio**](https://github.com/joansaro/joansaro-portfolio) | My bilingual portfolio with real full-page screenshots of every project | Astro · Tailwind CSS |
+
+<p align="center"><sub>Plus front-end craft: <a href="https://github.com/joansaro/crestline-fire">crestline-fire</a> · <a href="https://github.com/joansaro/saro-inmobiliaria">saro-inmobiliaria</a> · <a href="https://github.com/joansaro/the-navaja-barber">the-navaja-barber</a> · <a href="https://github.com/joansaro/la-cafeteria">la-cafeteria</a></sub></p>
+
+---
+
 ### 🧰 Tech Stack
 
 **Backend**
@@ -51,6 +64,7 @@
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
 ![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
 ![Square](https://img.shields.io/badge/Square-3E4348?style=for-the-badge&logo=square&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
@@ -68,7 +82,7 @@
 ### 📫 Let's Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/andr%C3%A9s-santos-b9092b182/">
+  <a href="https://www.linkedin.com/in/andres-santos-dev/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://joansaro.com">
